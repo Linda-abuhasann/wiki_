@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Django",
+            "type": "debugpy",  // Changed from "python"
+            "request": "launch",
+            "program": "${workspaceFolder}/manage.py",
+            "args": ["runserver", "--noreload"],  // Fixed typo
+            "django": true,
+            "python": "${workspaceFolder}/.venv/bin/python",  // Keep this line
+            "console": "integratedTerminal"  // Recommended addition
+        }
+    ]
+}

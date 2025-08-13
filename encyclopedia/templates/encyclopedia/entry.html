@@ -1,0 +1,18 @@
+{% extends "encyclopedia/layout.html" %}
+
+
+{% block title %}
+    {{ title }}
+{% endblock %}
+
+{% block body %}
+    <h1> {{ title }}</h1>
+    <p style="color: gray; font-size:medium;">
+        This page was converted from Markdown to HTML.
+    </p>
+    <div>
+        {{ content|safe }}
+    </div>
+
+    <a href="{% url 'edit' title=title %}">Edit Page</a>
+{% endblock %}

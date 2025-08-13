@@ -1,0 +1,21 @@
+{% extends "encyclopedia/layout.html" %}
+{% block title %}
+    Create entry
+{% endblock %}
+
+{% block body %}
+    <h1>Create Entry</h1>
+        `
+    <form action="{% url 'create' %}" method="post">
+        {% csrf_token %}
+        <div>
+            <input type="text" name="title" placeholder="Enter Title" required>
+        </div>
+
+        <textarea name="content" placeholder="Entry Content" required></textarea>
+        <button type="submit">Create</button>
+    </form> 
+    <a href="{% url 'index' %}">Back to home</a>
+
+{% endblock %}
+
